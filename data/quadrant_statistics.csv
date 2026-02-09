@@ -1,0 +1,5 @@
+strategic_quadrant,customer_count,avg_churn_prob,avg_6mo_clv,total_clv_at_risk,avg_historical_clv,avg_tenure,avg_monthly_charges,percentage_of_total
+At-Risk VIPs,177,0.29,369.02,65315.94,1809.08,35.86,92.87,2.5
+Champions,3345,0.14,409.54,1369922.9,1640.83,38.29,86.11,47.5
+Loyal & Low Maintenance,2994,0.13,148.16,443594.7,593.79,28.95,38.66,42.5
+Opportunity / Cost-Conscious,527,0.54,138.38,72927.13,1150.14,13.1,68.11,7.5
